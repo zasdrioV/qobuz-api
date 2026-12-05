@@ -6,9 +6,9 @@ A zero-dependency, standalone Node.js REST API for Qobuz metadata, search, strea
 
 ## One-Click Deploy to Vercel
 
-> Before clicking from your own GitHub repo, replace `zasdrioV/qobuz-api` in the button URL below with your GitHub repository path.
+> Make sure this code is pushed to `https://github.com/zasdrioV/qobuz-api` first (public repo or accessible to your Vercel GitHub integration). If you name your repository something else, replace `qobuz-api` in the button link below.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2zasdrioV%2Fqobuz-api&env=ADMIN_KEY,QOBUZ_DEFAULT_REGION,QOBUZ_CREDENTIALS_JSON,API_ACCESS_KEY&envDescription=Set%20ADMIN_KEY%20to%20unlock%20the%20%2Fadmin%20credential%20manager.%20Set%20QOBUZ_CREDENTIALS_JSON%20(or%20leave%20%5B%5D%20and%20add%20credentials%20in%20%2Fadmin).%20Optional%20API_ACCESS_KEY%20protects%20bot%20endpoints.&project-name=qobuz-api)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FzasdrioV%2Fqobuz-api&project-name=qobuz-api&env=ADMIN_KEY,QOBUZ_DEFAULT_REGION,QOBUZ_CREDENTIALS_JSON&envDefaults=%7B%22QOBUZ_DEFAULT_REGION%22%3A%22US%22%2C%22QOBUZ_CREDENTIALS_JSON%22%3A%22%5B%5D%22%7D&envDescription=ADMIN_KEY%20unlocks%20the%20%2Fadmin%20owner%20dashboard.%20Leave%20QOBUZ_CREDENTIALS_JSON%20as%20%5B%5D%20to%20add%20credentials%20later%20in%20%2Fadmin.%20You%20can%20optionally%20add%20API_ACCESS_KEY%20in%20Vercel%20Settings.)
 
 ### Recommended for Persistent `/admin` Changes on Vercel
 Vercel serverless containers are stateless by default. To make credentials you **add, edit, or remove** in `/admin` persist permanently across cold starts and all serverless instances without redeploying:
