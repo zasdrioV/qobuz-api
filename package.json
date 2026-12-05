@@ -1,0 +1,24 @@
+{
+  "name": "qobuz-api",
+  "version": "1.0.0",
+  "description": "Standalone Vercel-deployable Qobuz REST API with multi-region and multi-credential automatic failover.",
+  "type": "module",
+  "main": "api/index.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "qobuz",
+    "api",
+    "vercel",
+    "music",
+    "streaming",
+    "serverless"
+  ],
+  "license": "MIT"
+}
