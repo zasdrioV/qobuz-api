@@ -6,7 +6,7 @@ A zero-dependency, standalone Node.js REST API for Qobuz metadata, search, strea
 
 ## One-Click Deploy to Vercel
 
-> Before clicking from your own GitHub repo, replace `YOUR_GITHUB_USERNAME/qobuz-api` in the button URL below with your GitHub repository path.
+> Before clicking from your own GitHub repo, replace `zasdrioV/qobuz-api` in the button URL below with your GitHub repository path.
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FYOUR_GITHUB_USERNAME%2Fqobuz-api&env=ADMIN_KEY,QOBUZ_DEFAULT_REGION,QOBUZ_CREDENTIALS_JSON,API_ACCESS_KEY&envDescription=Set%20ADMIN_KEY%20to%20unlock%20the%20%2Fadmin%20credential%20manager.%20Set%20QOBUZ_CREDENTIALS_JSON%20(or%20leave%20%5B%5D%20and%20add%20credentials%20in%20%2Fadmin).%20Optional%20API_ACCESS_KEY%20protects%20bot%20endpoints.&project-name=qobuz-api)
 
